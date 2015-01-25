@@ -14,4 +14,9 @@ Supposing you have the pyplatec code check out under ~/repos/pyplatec run:
 docker run -t -i -v ~/repos:/code ogrisel/python-winbuilder bash
 ```
 
+It will download a large docker image and open a bash console into the image. From there we can run a wine console:
+
+```bash
+WINEPREFIX=/wine/wine-py2.7.8-64 wineconsole --backend=curses cmd
+```
 
