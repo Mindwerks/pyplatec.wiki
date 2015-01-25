@@ -13,7 +13,11 @@ Supposing you have the pyplatec code check out under ~/repos/pyplatec run:
 ```bash
 docker run -t -i -v ~/repos:/code ogrisel/python-winbuilder bash
 ```
+In the wine console move to the pyplatec directory:
 
+```bash
+cd ../code/pyplatec
+```
 It will download a large docker image and open a bash console into the image. From there we can run a wine console:
 
 ```bash
